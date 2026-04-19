@@ -16,3 +16,4 @@
 - `git reflog` = `git reflog show HEAD` — показать лог действий с HEAD
 - `git gc` — удалить ненужные файлы и оптимизировать локальный репозиторий
 ### Lorem ipsum dolor sit amet, consectetur adipiscing elit
+### Lorem ipsum dolor sit amet, consectetur adipiscing elit
